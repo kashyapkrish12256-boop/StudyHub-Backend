@@ -269,8 +269,7 @@ const forgotPassword = asyncHandler(async (req, res) => {
     await sendEmail({
         emailContent: forgotPasswordMailGenContent(
             user.username,
-            `${req.protocol}://localhost:5500/reset-passoword/rest-password.html?resetToken=${unhashedToken}`,
-            //`${req.protocol}://${req.get("host")}/api/v1/auth/reset-password/${unhashedToken}`,
+            `${req.protocol}://studyhub-fronted.vercel.app//reset-passoword/rest-password.html?resetToken=${unhashedToken}`,
         ),
         email: user.email,
         subject: "Password reset request",
